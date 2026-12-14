@@ -9,13 +9,13 @@
     <img height="200" align="center" src="./profile/stats.svg" />
   </picture>
 </a>
-<a href="./profile/stats.svg">
+<a href="./profile/languages.svg">
   <picture>
     <source
-      srcset="./profile/stats.svg"
+      srcset="./profile/languages.svg"
       media="(prefers-color-scheme: dark)"
     />
-    <img height="200" align="center" src="./profile/stats.svg" />
+    <img height="200" align="center" src="./profile/languages.svg" />
   </picture>
 </a>
 
