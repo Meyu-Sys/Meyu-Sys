@@ -24,7 +24,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate language card
-        uses: stats-organization/github-readmen-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           option: username=${{ github.repository_owner }}&layout=compact&langs_count=4&theme=transparent
