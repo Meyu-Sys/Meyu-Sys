@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&theme=github_dark
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=github_dark&card_width=320
           path: profile/languages.svg
           token: ${{ secrets.AUTH_TOKEN }}
 
